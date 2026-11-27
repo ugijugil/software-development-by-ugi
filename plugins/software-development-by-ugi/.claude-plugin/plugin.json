@@ -1,0 +1,24 @@
+{
+  "name": "software-development-by-ugi",
+  "version": "0.2.0",
+  "description": "Software Development by Ugi — end-to-end software development lifecycle toolkit: requirement gathering, architecture, database design, development (web/mobile/backend), QA, DevOps, technical writing, UX design, existing-codebase analysis, and legacy reengineering — usable independently or orchestrated by scenario.",
+  "author": {
+    "name": "Ugi"
+  },
+  "keywords": [
+    "software-development",
+    "sdlc",
+    "prd",
+    "architecture",
+    "database",
+    "web-development",
+    "mobile-development",
+    "backend-development",
+    "qa",
+    "devops",
+    "technical-writing",
+    "ux-design",
+    "codebase-analysis",
+    "legacy-reengineering"
+  ]
+}

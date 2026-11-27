@@ -1,0 +1,16 @@
+{
+  "name": "ugi-plugins",
+  "owner": { "name": "Ugi", "url": "https://github.com/ugijugil" },
+  "metadata": {
+    "description": "Kumpulan plugin/skill buatan Ugi untuk Claude."
+  },
+  "plugins": [
+    {
+      "name": "software-development-by-ugi",
+      "source": "./plugins/software-development-by-ugi",
+      "description": "Toolkit siklus pengembangan software end-to-end (13 skill): PRD, UX, arsitektur, database, web/mobile/backend, QA, DevOps, technical writing, analisis codebase, dan reengineering.",
+      "version": "0.2.0",
+      "category": "development"
+    }
+  ]
+}
